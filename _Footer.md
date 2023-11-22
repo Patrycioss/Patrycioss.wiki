@@ -1,2 +1,0 @@
-[Background Scroller Parallax](https://github.com/Patrycioss/Patrycioss/wiki/Background-Scroller-Parallax)
-[Hover Over Object with Mouse](https://github.com/Patrycioss/Patrycioss/wiki/Detect-mouse-hovering-over-object)
