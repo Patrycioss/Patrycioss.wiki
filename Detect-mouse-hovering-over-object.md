@@ -1,1 +1,3 @@
 I made a [system](https://github.com/Patrycioss/Patrycioss/tree/026ab4e008b14662cfec2bd3e5f2d076b0b05679/CodeSnippets/HoverSystem) that makes it easier for me to make GameObjects in Unity detect if the mouse hovers over them. It uses an [interface](https://github.com/Patrycioss/Patrycioss/blob/026ab4e008b14662cfec2bd3e5f2d076b0b05679/CodeSnippets/HoverSystem/IMouseOver.cs) that any monobehaviour can implement and a [script](https://github.com/Patrycioss/Patrycioss/blob/026ab4e008b14662cfec2bd3e5f2d076b0b05679/CodeSnippets/HoverSystem/HoverOverCamera.cs) that can be put on the camera to detect if the mouse is hovering over the object as long as it has a collider. 
+
+[Original Project](https://github.com/Patrycioss/HearthstoneClone)
