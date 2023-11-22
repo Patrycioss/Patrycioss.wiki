@@ -2,6 +2,8 @@ _[Code here](https://github.com/Patrycioss/Patrycioss/blob/9434845521d8877d334cd
 
 I made scriptable wave objects for enemies in a tower defense game that can be edited within the editor. It allows for customisation of the intervals between the waves, the intervals between the enemies, the types of enemies that are spawned and the amount of them.
 
+[Original Project](https://github.com/Patrycioss/TowerDefense)
+
 The art used here is not my own and can be found here: 
 https://www.kenney.nl/assets/tower-defense-top-down
 
